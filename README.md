@@ -19,6 +19,7 @@ The AntelopeJS contract for sending email: one API for single, batch and templat
 - `Send` sends one message with text or HTML, recipients, threading headers and attachments.
 - `SendBatch` sends several messages in one call, with shared defaults.
 - `SendTemplate` renders a provider template or an inline template with variables.
+- `renderInlineTemplate` renders an inline template with variables, so every provider that renders inline templates itself substitutes the same way.
 - `GetCapabilities` reports what the provider supports, such as scheduling or tracking.
 - `Send` and `SendTemplate` return a status, an optional provider message ID, and optional error details. `SendBatch` returns totals and one result per message. `GetCapabilities` returns provider features and limits, not delivery results.
 
