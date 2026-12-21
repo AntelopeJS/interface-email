@@ -1,5 +1,55 @@
 # Changelog
 
+## v0.2.3
+
+[compare changes](https://github.com/AntelopeJS/interface-email/compare/v0.2.2...v0.2.3)
+
+### 📖 Documentation
+
+- List renderInlineTemplate in the README ([#72](https://github.com/AntelopeJS/interface-email/pull/72))
+
+### 📦 Build
+
+- Bump tooling-configs to 0.10.7 and enforce a 24h minimum release age ([#57](https://github.com/AntelopeJS/interface-email/pull/57))
+- **ci:** Sync tooling-configs 0.10.12 ([#61](https://github.com/AntelopeJS/interface-email/pull/61))
+- **deps:** Move tooling-configs to 0.10.14 ([#64](https://github.com/AntelopeJS/interface-email/pull/64))
+- **deps:** Move tooling-configs to 0.10.15 ([#65](https://github.com/AntelopeJS/interface-email/pull/65))
+- **deps:** Move tooling-configs to 0.10.18 ([#69](https://github.com/AntelopeJS/interface-email/pull/69))
+
+### 🏡 Chore
+
+- **deps:** Update dependency rimraf to v6.1.4 ([#55](https://github.com/AntelopeJS/interface-email/pull/55))
+- **deps:** Update dependency @types/node to v22.20.5 ([#59](https://github.com/AntelopeJS/interface-email/pull/59))
+- **deps:** Update dependency @antelopejs/core to ~1.24.0 ([#58](https://github.com/AntelopeJS/interface-email/pull/58))
+- **deps:** Update oxfmt to 0.80 and oxlint to 1.95 ([#60](https://github.com/AntelopeJS/interface-email/pull/60))
+- **deps:** Update dependency @antelopejs/core to v1.24.9 ([#62](https://github.com/AntelopeJS/interface-email/pull/62))
+- **deps:** Update non-major dependencies ([#63](https://github.com/AntelopeJS/interface-email/pull/63))
+- **deps:** Update dependency @antelopejs/core to v1.24.12 ([#66](https://github.com/AntelopeJS/interface-email/pull/66))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.16 ([#56](https://github.com/AntelopeJS/interface-email/pull/56))
+- **deps:** Update dependency @types/node to ^22.20.7 ([#68](https://github.com/AntelopeJS/interface-email/pull/68))
+- **deps:** Update dependency release-it to v21 ([#70](https://github.com/AntelopeJS/interface-email/pull/70))
+- **deps:** Update dependency @antelopejs/core to ~1.25.0 ([#71](https://github.com/AntelopeJS/interface-email/pull/71))
+- **deps:** Update dependency @antelopejs/core to v1.25.2 ([#73](https://github.com/AntelopeJS/interface-email/pull/73))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.19 ([#74](https://github.com/AntelopeJS/interface-email/pull/74))
+- **deps:** Update dependency @antelopejs/core to v1.25.3 ([#75](https://github.com/AntelopeJS/interface-email/pull/75))
+- **deps:** Update antelopejs tooling configs ([#76](https://github.com/AntelopeJS/interface-email/pull/76))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.22 ([#77](https://github.com/AntelopeJS/interface-email/pull/77))
+- **deps:** Update non-major dependencies ([#78](https://github.com/AntelopeJS/interface-email/pull/78))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.23 ([#80](https://github.com/AntelopeJS/interface-email/pull/80))
+- **deps:** Update dependency @antelopejs/core to v1.25.5 ([#79](https://github.com/AntelopeJS/interface-email/pull/79))
+- **deps:** Update dependency @antelopejs/tooling-configs to ~0.11.0 ([#81](https://github.com/AntelopeJS/interface-email/pull/81))
+- **deps:** Update dependency @antelopejs/core to ~1.26.0 ([#82](https://github.com/AntelopeJS/interface-email/pull/82))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.8 ([#83](https://github.com/AntelopeJS/interface-email/pull/83))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.9 ([#85](https://github.com/AntelopeJS/interface-email/pull/85))
+- **deps:** Update antelopejs packages ([#84](https://github.com/AntelopeJS/interface-email/pull/84))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.10 ([#86](https://github.com/AntelopeJS/interface-email/pull/86))
+- **deps:** Update dependency @types/node to ^22.20.8 ([#87](https://github.com/AntelopeJS/interface-email/pull/87))
+- **deps:** Update pnpm to v10.34.10 ([#88](https://github.com/AntelopeJS/interface-email/pull/88))
+
+### ❤️ Contributors
+
+- Antony Rizzitelli
+
 ## v0.2.2
 
 [compare changes](https://github.com/AntelopeJS/interface-email/compare/v0.2.1...v0.2.2)
