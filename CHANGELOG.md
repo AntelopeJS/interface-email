@@ -1,5 +1,23 @@
 # Changelog
 
+## v0.2.4
+
+[compare changes](https://github.com/AntelopeJS/interface-email/compare/v0.2.3...v0.2.4)
+
+### 📖 Documentation
+
+- **attachments:** Say how a url attachment is downloaded ([#93](https://github.com/AntelopeJS/interface-email/pull/93))
+
+### 🏡 Chore
+
+- **deps:** Update antelopejs packages ([#90](https://github.com/AntelopeJS/interface-email/pull/90))
+- SQL and cloud providers ([#91](https://github.com/AntelopeJS/interface-email/pull/91))
+- **deps:** Update antelopejs packages ([#92](https://github.com/AntelopeJS/interface-email/pull/92))
+
+### ❤️ Contributors
+
+- Antony Rizzitelli
+
 ## v0.2.3
 
 [compare changes](https://github.com/AntelopeJS/interface-email/compare/v0.2.2...v0.2.3)
