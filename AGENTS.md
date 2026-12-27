@@ -11,13 +11,13 @@ The AntelopeJS contract for sending email, published as `@antelopejs/interface-e
 ## Checks
 
 - `tests/json-object.types.ts` is a compile-time test of what `JsonObject` accepts and rejects. `tsconfig.json` (typecheck) includes `tests`; `tsconfig.build.json` (the `build` script) emits only `src`.
-- The package has no runtime tests. `pnpm test` runs `pnpm run build`, which emits `dist` and its declarations; `pnpm run checks` runs it once.
-- CI also checks `README.md` and `docs/` with the shared documentation action (`docs-files` in `.github/workflows/ci.yml`). `pnpm run checks` does not run that check. To run it locally, clone `AntelopeJS/tooling-configs` at the commit `ci-node.yml` pins, run `npm ci --prefix <clone>/actions/docs --omit=dev --ignore-scripts`, then from this repository `node <clone>/actions/docs/check.mjs --files $'README.md\ndocs'`.
+- `tests/render-inline-template.test.ts` holds the runtime tests, for `renderInlineTemplate`. `pnpm test` runs `pnpm run build`, which emits `dist` and its declarations, then `node --test`; `pnpm run checks` runs it once.
+- CI also checks `README.md` and `docs/` with the shared documentation action (`docs-files` in `.github/workflows/ci.yml`). `pnpm run checks` runs it too, in its `ci:gates` step. To run it alone: `npx -y github:AntelopeJS/.github#v2 docs`.
 
 ## Shipped files
 
 - `docs/` and `skills/` ship in the npm package. `skills/` reaches users through `antelopeJs.skills`; when the interface changes, update `skills/email-interface/SKILL.md` and the matching page in `docs/`.
-- The Release workflow runs release-it, which writes `CHANGELOG.md` through changelogen.
+- The Release workflow writes `CHANGELOG.md` itself, then runs release-it without its changelogen plugin.
 
 <!-- antelopejs-guardrails:start -->
 <!-- Managed by @antelopejs/tooling-configs. `antelopejs-sync` rewrites everything between these markers; write repository-specific guidance outside them. -->
