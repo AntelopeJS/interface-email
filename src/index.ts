@@ -157,7 +157,12 @@ export interface TemplateEmailParams {
   template: ProviderTemplate | InlineTemplate;
   /** Variables for template substitution */
   variables?: JsonObject;
-  /** Per-recipient variables (keyed by email address) */
+  /**
+   * Per-recipient variables (keyed by email address). A provider can ignore
+   * them, and {@link ProviderFeatures} has no flag that says so. Check the
+   * provider's documentation, or send one message per recipient with
+   * `variables`.
+   */
   recipientVariables?: Record<string, JsonObject>;
 
   from?: EmailAddress;
