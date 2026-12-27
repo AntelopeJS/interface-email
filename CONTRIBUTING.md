@@ -44,7 +44,8 @@ the default branch.
 ## Releases
 
 Releases are published from GitHub Actions: the `latest` channel from the
-default branch and the `next` channel from a branch named `next`. See the
+default branch, and `next` previews from a `release.yml` dispatch with
+`preview: true` on the default branch or a `work/*` branch. See the
 organization-wide
 [release channels guide](https://github.com/AntelopeJS/.github/blob/main/CONTRIBUTING.md#release-channels)
 for how prereleases and stable fixes are handled.
