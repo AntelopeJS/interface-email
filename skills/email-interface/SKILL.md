@@ -99,7 +99,7 @@ Also declare `"antelopeJs": { "implements": ["@antelopejs/interface-email"] }` i
 ## Gotchas
 
 - All four functions are async proxy crossings. With the interface in `dependencies`, calls made before the provider attaches are queued (always `await`); startup aborts if no loaded module provides it. Use `optionalDependencies` if email may legitimately be absent.
-- Failures are usually reported in the response, not thrown: check `response.success` and `response.error` (its `retryable` flag tells you whether to retry).
+- Failures are usually reported in the response, not thrown: check `response.success` and `response.error` (its `retryable` flag is a hint that a retry may succeed, not that it is safe: a send that timed out may already be accepted, so a retry can deliver it twice).
 - Feature support varies by provider — gate `schedule`, `tracking`, `tags`, `metadata`, `priority` and templates on `(await GetCapabilities()).features` before relying on them.
 - `EmailParams` requires only `to` and `subject`; provide at least one of `text` / `html` (both for client compatibility). `from` falls back to the provider default.
 - `Attachment` is a union with exactly one source field: `content: Buffer`, `content` + `encoding: "base64"`, `path`, or `url`. Inline images need `cid` (referenced as `cid:yourCid` in HTML) and `inline: true`.
