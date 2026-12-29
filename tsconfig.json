@@ -6,8 +6,6 @@
     "types": ["node"],
     "esModuleInterop": true,
     "strict": true,
-    "experimentalDecorators": true,
-    "emitDecoratorMetadata": true,
     "declaration": true,
     "sourceMap": true,
     "rewriteRelativeImportExtensions": true,
